@@ -1,0 +1,15 @@
+
+----- OPTIMAL TRANSPORT PLAN -----
+Destination      : abc
+Vehicle ID       : 525
+Vehicle Type     : Truck
+Mileage          : 6.0 km/l
+Max Load         : 10000.0 kg
+Actual Load      : 356.0 kg
+Fuel Cost/Litre  : ₹100.0
+Average Speed    : 60.0 km/h
+Best Route       : b
+Distance         : 15.0 km
+Travel Time      : 0.25 hrs
+Total Cost       : ₹250.00 rupees only
+---------------------------------

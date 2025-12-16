@@ -1,0 +1,2 @@
+vehicleType,vehicleId,mileage,maxLoad,load,fuelCostPerLitre,avgSpeed
+Truck,525,6.0,10000.0,356.0,100.0,60.0
